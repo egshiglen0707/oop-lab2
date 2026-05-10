@@ -1,0 +1,4 @@
+*.class
+desc.txt
+*.pdf
+.DS_Store
